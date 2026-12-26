@@ -24,7 +24,7 @@
 | :--- | :---: | :--- |
 | **[click-here](https://github.com/Hoshino-tyut/click-here)** | `TypeScript` | 点这里 (ClickHere)：把软件截图转成可跟着点击的离线互动教程 |
 | **[lumenpiano](https://github.com/Hoshino-tyut/lumenpiano)** | `Python` | LumenPiano · 拾光琴：把电脑键盘变成钢琴的 Windows 练习工具（瀑布落音 + MIDI + T88 灯效同步） |
-| **[recall-radar](https://github.com/Hoshino-tyut/recall-radar)** | `HTML` | 单文件离线优先间隔重复记忆卡（Spaced Repetition Flashcards） |
+| **[recall-radar](https://github.com/Hoshino-tyut/recall-radar)** | `HTML` | 单文件离线优先间隔重复记忆卡（[在线体验](https://hoshino-tyut.github.io/recall-radar/)） |
 | **[zhangzhang](https://github.com/Hoshino-tyut/zhangzhang)** | `Go` | 移动优先、可自托管的个人记账工具（基于 ezBookkeeping） |
 
 ---
@@ -32,7 +32,11 @@
 ### 🧰 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github" alt="Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=light" alt="Tech Stack" />
+  </picture>
 </p>
 
 ---
@@ -40,6 +44,22 @@
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Hoshino-tyut&show_icons=true&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hoshino-tyut&layout=compact&hide_border=true&bg_color=00000000" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=default" alt="GitHub Profile Summary" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000&theme=github-dark-blue" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000" />
+    <img height="150" src="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000" alt="GitHub Streak" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=default" />
+    <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=default" alt="Repos per Language" />
+  </picture>
 </p>
