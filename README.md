@@ -1,65 +1,18 @@
-<div align="center">
+# Hoshino
 
-# Hi, I'm Hoshino 👋
+把桌上已有的东西，做成不用注册就能试一次的本地小工具。
 
-**Building local-first tools, AI agent workflows & playful desktop utilities.**
+计算机科学与技术在读。目前公开维护一间很小的工作室：琴、灯、能跟着点的教程，和一张离线复习卡。
 
-专注于轻量级桌面效率工具、离线应用、硬件外设联动与多智能体工作流。
+## 可以直接试
 
-</div>
+- **[拾光琴 LumenPiano](https://github.com/Hoshino-tyut/lumenpiano)**：把电脑键盘变成钢琴，支持简谱/五线谱、Looper 与录制导出。实体灯默认关闭，且仅覆盖 26 个字母键。
+- **[AI 哨灯 T88](https://github.com/Hoshino-tyut/t88-agent-light)**：用有线机械键盘的灯效显示多个 AI 助手状态。原生 T88 做过实机验证；OpenRGB 路径为模拟验证。
+- **[点这里 ClickHere](https://github.com/Hoshino-tyut/click-here)**：把几张软件截图变成离线可跟着点的聚光灯教程，支持像素级隐私打码与单文件 HTML / WebM 导出。
+- **[复习雷达 Recall Radar](https://hoshino-tyut.github.io/recall-radar/)**：一个离线 HTML 间隔重复闪卡（SM-2），打开浏览器就能复习。
 
----
+这几个项目是连在一起的：「点这里」用来做「拾光琴」的玩法引导；「AI 哨灯」的有线键盘通信层被「拾光琴」复用。
 
-### 🚀 Featured Projects
+## 现在的原则
 
-#### 🤖 AI Agent & Developer Workflow
-| Project | Tech | What it does |
-| :--- | :---: | :--- |
-| **[win-guard-monitor](https://github.com/Hoshino-tyut/win-guard-monitor)** | `PowerShell` | Windows 零依赖网络纯净度监控、多智能体本地 Token 统计、图形版电脑变动对比器与高 DPI 网络胶囊 |
-| **[t88-agent-light](https://github.com/Hoshino-tyut/t88-agent-light)** | `Python` | AI 哨灯 T88：用有线键盘灯效实时映射多个 AI 助手的任务状态 |
-| **[multi-model-orca-lead](https://github.com/Hoshino-tyut/multi-model-orca-lead)** | `PowerShell` | 基于 Orca Git Worktrees 的多模型并行开发协调 Skill |
-
-#### 🛠️ Local-First & Creative Utilities
-| Project | Tech | What it does |
-| :--- | :---: | :--- |
-| **[click-here](https://github.com/Hoshino-tyut/click-here)** | `TypeScript` | 点这里 (ClickHere)：把软件截图转成可跟着点击的离线互动教程 |
-| **[lumenpiano](https://github.com/Hoshino-tyut/lumenpiano)** | `Python` | LumenPiano · 拾光琴：把电脑键盘变成钢琴的 Windows 练习工具（瀑布落音 + MIDI + T88 灯效同步） |
-| **[recall-radar](https://github.com/Hoshino-tyut/recall-radar)** | `HTML` | 单文件离线优先间隔重复记忆卡（[在线体验](https://hoshino-tyut.github.io/recall-radar/)） |
-| **[zhangzhang](https://github.com/Hoshino-tyut/zhangzhang)** | `Go` | 移动优先、可自托管的个人记账工具（基于 ezBookkeeping） |
-
----
-
-### 🧰 Tech Stack
-
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,go,c,powershell,html,git,github&theme=light" alt="Tech Stack" />
-  </picture>
-</p>
-
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hoshino-tyut&theme=default" alt="GitHub Profile Summary" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000&theme=github-dark-blue" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000" />
-    <img height="150" src="https://streak-stats.demolab.com/?user=Hoshino-tyut&hide_border=true&background=00000000" alt="GitHub Streak" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=default" />
-    <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hoshino-tyut&theme=default" alt="Repos per Language" />
-  </picture>
-</p>
+2027 年公开仓库只精修上面四个，不再为了凑数开新坑。课程练习与游戏开发实验留在私有仓库，等我自己能合上文档讲清楚再公开。
