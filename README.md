@@ -16,3 +16,13 @@
 ## 现在的原则
 
 2027 年公开仓库只精修上面四个，不再为了凑数开新坑。课程练习与游戏开发实验留在私有仓库，等我自己能合上文档讲清楚再公开。
+
+另外，[`cyber-forge-3d`](https://github.com/Hoshino-tyut/cyber-forge-3d) — 长期维护的 3D 预览实验。
+
+---
+
+## English Summary
+
+Computer science student building small, local-first tools you can try without signing up.
+Current public focus centers on four connected projects: LumenPiano, AI Sentinel Light T88, ClickHere, and Recall Radar.
+Also maintaining [`cyber-forge-3d`](https://github.com/Hoshino-tyut/cyber-forge-3d) as an ongoing 3D preview experiment.
